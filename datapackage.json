@@ -1,0 +1,139 @@
+{
+  "name": "ticket-market-data-samples",
+  "title": "Ticket Market Data Samples: primary vs resale prices, listings and completed sales",
+  "description": "Real snapshots of the live event ticket market from Ticker (findticker.com): all-in floor and median prices across Vivid Seats, StubHub, SeatGeek, Gametime, Ticketmaster Resale and Ticketmaster primary, listing depth, featured section-level prices, and completed resale sales velocity for upcoming US concerts, NFL, NBA, NHL and college games, residencies and theater.",
+  "version": "2026.12.17",
+  "created": "2026-12-17",
+  "homepage": "https://findticker.com/",
+  "keywords": ["ticket market data", "secondary ticket market", "ticket prices", "primary vs resale", "ticket sales data", "StubHub", "Vivid Seats", "SeatGeek", "Ticketmaster", "Gametime", "concerts", "NFL", "NBA", "NHL", "theater"],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {"title": "Ticker", "path": "https://findticker.com/"},
+    {"title": "Ticker MCP server", "path": "https://findticker.com/docs/mcp"}
+  ],
+  "resources": [
+    {
+      "name": "events",
+      "path": "data/events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per event across 80 headline upcoming US events. Snapshot as of 2026-12-14 00:00 UTC.",
+      "schema": {
+        "primaryKey": ["event_id"],
+        "fields": [
+          {"name": "as_of", "type": "datetime", "constraints": {"required": true}, "description": "Latest market reading used, at or before this UTC instant."},
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}, "description": "Ticker event id. Open it at https://findticker.com/events/{event_id}."},
+          {"name": "event_name", "type": "string", "constraints": {"required": true}},
+          {"name": "performer", "type": "string", "description": "Headliner, home team or show."},
+          {"name": "category", "type": "string", "constraints": {"required": true, "enum": ["concerts", "sports", "theater"]}},
+          {"name": "genre_or_league", "type": "string", "description": "League or genre, blank when none applies."},
+          {"name": "local_date", "type": "date", "constraints": {"required": true}, "description": "Event date at the venue."},
+          {"name": "local_time", "type": "string", "description": "Start time at the venue, 24 hour clock."},
+          {"name": "starts_at_utc", "type": "datetime", "constraints": {"required": true}},
+          {"name": "venue_name", "type": "string", "constraints": {"required": true}},
+          {"name": "venue_city", "type": "string", "constraints": {"required": true}},
+          {"name": "venue_state", "type": "string"},
+          {"name": "venue_capacity", "type": "integer"},
+          {"name": "resale_cheapest_all_in_usd", "type": "number", "description": "Lowest all-in resale asking price across Vivid Seats, StubHub, SeatGeek, Gametime and Ticketmaster Resale."},
+          {"name": "resale_cheapest_marketplace", "type": "string", "constraints": {"enum": ["Vivid Seats", "StubHub", "SeatGeek", "Gametime", "Ticketmaster Resale"]}, "description": "Marketplace holding that lowest all-in asking price."},
+          {"name": "vivid_seats_lowest_all_in_usd", "type": "number", "description": "Vivid Seats lowest all-in asking price."},
+          {"name": "vivid_seats_median_all_in_usd", "type": "number", "description": "Vivid Seats median all-in asking price."},
+          {"name": "vivid_seats_listings", "type": "integer", "description": "Vivid Seats listings on sale."},
+          {"name": "vivid_seats_tickets", "type": "integer", "description": "Vivid Seats tickets on sale."},
+          {"name": "primary_face_low_usd", "type": "number", "description": "Lowest Ticketmaster face price before fees."},
+          {"name": "primary_face_high_usd", "type": "number"},
+          {"name": "primary_lowest_all_in_usd", "type": "number", "description": "Lowest Ticketmaster primary asking price after fees and Ticketmaster taxes."},
+          {"name": "primary_seats_on_sale", "type": "integer", "description": "Ticketmaster primary seats still on sale."},
+          {"name": "primary_taken_pct", "type": "number", "constraints": {"minimum": 0, "maximum": 100}, "description": "Percent of the Ticketmaster primary house no longer on sale."},
+          {"name": "resale_to_primary_ratio", "type": "number", "description": "resale_cheapest_all_in_usd divided by primary_lowest_all_in_usd."},
+          {"name": "resale_marketplaces_priced", "type": "integer", "description": "Resale marketplaces with an all-in asking price for the event."},
+          {"name": "ticker_url", "type": "string", "constraints": {"required": true}}
+        ]
+      }
+    },
+    {
+      "name": "marketplace_prices",
+      "path": "data/marketplace_prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per event and marketplace across six major US ticket marketplaces. Snapshot as of 2026-12-14 00:00 UTC.",
+      "schema": {
+        "primaryKey": ["event_id", "marketplace"],
+        "foreignKeys": [{"fields": "event_id", "reference": {"resource": "events", "fields": "event_id"}}],
+        "fields": [
+          {"name": "as_of", "type": "datetime", "constraints": {"required": true}},
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}},
+          {"name": "marketplace", "type": "string", "constraints": {"required": true, "enum": ["Vivid Seats", "StubHub", "SeatGeek", "Gametime", "Ticketmaster Resale", "Ticketmaster"]}},
+          {"name": "market_side", "type": "string", "constraints": {"required": true, "enum": ["resale", "primary"]}},
+          {"name": "lowest_all_in_usd", "type": "number"},
+          {"name": "median_all_in_usd", "type": "number"},
+          {"name": "lowest_price_before_fees_usd", "type": "number"},
+          {"name": "median_price_before_fees_usd", "type": "number"},
+          {"name": "listings", "type": "integer"},
+          {"name": "tickets", "type": "integer"}
+        ]
+      }
+    },
+    {
+      "name": "section_prices",
+      "path": "data/section_prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per priced Vivid Seats section across the eight featured events. Snapshot as of 2026-12-14 00:00 UTC.",
+      "schema": {
+        "foreignKeys": [{"fields": "event_id", "reference": {"resource": "events", "fields": "event_id"}}],
+        "fields": [
+          {"name": "as_of", "type": "datetime", "constraints": {"required": true}},
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}},
+          {"name": "marketplace", "type": "string", "constraints": {"required": true, "enum": ["Vivid Seats"]}},
+          {"name": "section", "type": "string", "constraints": {"required": true}},
+          {"name": "tickets", "type": "integer"},
+          {"name": "lowest_all_in_usd", "type": "number"},
+          {"name": "median_all_in_usd", "type": "number"},
+          {"name": "highest_all_in_usd", "type": "number"}
+        ]
+      }
+    },
+    {
+      "name": "featured_event_sales_velocity",
+      "path": "data/featured_event_sales_velocity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Completed resale purchases and Ticketmaster primary seats taken for eight featured events, read live on 2026-12-16.",
+      "schema": {
+        "primaryKey": ["event_id"],
+        "foreignKeys": [{"fields": "event_id", "reference": {"resource": "events", "fields": "event_id"}}],
+        "fields": [
+          {"name": "read_date", "type": "date", "constraints": {"required": true}},
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}},
+          {"name": "event_name", "type": "string", "constraints": {"required": true}},
+          {"name": "category", "type": "string", "constraints": {"required": true}},
+          {"name": "genre_or_league", "type": "string"},
+          {"name": "local_date", "type": "date", "constraints": {"required": true}},
+          {"name": "venue_name", "type": "string", "constraints": {"required": true}},
+          {"name": "venue_city", "type": "string", "constraints": {"required": true}},
+          {"name": "vivid_seats_completed_sales_24h", "type": "integer", "constraints": {"minimum": 0}, "description": "Completed Vivid Seats resale purchases over 24 hours."},
+          {"name": "vivid_seats_completed_sales_7d", "type": "integer", "constraints": {"minimum": 0}, "description": "Completed Vivid Seats resale purchases over 7 days."},
+          {"name": "vivid_seats_read_at", "type": "datetime", "constraints": {"required": true}},
+          {"name": "stubhub_completed_sales_24h", "type": "integer", "constraints": {"minimum": 0}, "description": "Completed StubHub resale purchases over 24 hours."},
+          {"name": "stubhub_completed_sales_7d", "type": "integer", "constraints": {"minimum": 0}, "description": "Completed StubHub resale purchases over 7 days."},
+          {"name": "stubhub_reported_tickets_sold_7d", "type": "integer", "constraints": {"minimum": 0}, "description": "Tickets StubHub itself reports as sold for the event over 7 days."},
+          {"name": "stubhub_read_at", "type": "datetime", "constraints": {"required": true}},
+          {"name": "ticketmaster_primary_seats_taken_24h", "type": "integer", "constraints": {"minimum": 0}, "description": "Ticketmaster primary seats removed from open primary inventory over 24 hours."},
+          {"name": "ticketmaster_sections_with_seats_taken_24h", "type": "integer", "constraints": {"minimum": 0}},
+          {"name": "ticker_url", "type": "string", "constraints": {"required": true}}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+as_of,event_id,marketplace,section,tickets,lowest_all_in_usd,median_all_in_usd,highest_all_in_usd
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Sky Deck,22,618,722,795
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 350,28,677,920,1270
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 355,28,691,881,1025
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 326,16,697,763,1020
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 429,42,726,900,1212
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 351,22,729,899,1020
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 446,14,730,1091,1319
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 349,23,732,895,2370
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 430,18,734,841,1020
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 354,36,738,974.5,4610
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 428,24,740,882,1470
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 441,28,742,978.5,1241
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 318,8,751,761,1437
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 445,33,754,851,957
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 433,42,767,912.5,1375
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 353,22,768,896,1104
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 434,28,778,966,1609
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 436,26,783,1070,3290
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 431,24,787,922,1628
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 324,22,788,1020,1450
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 440,30,790,937,1666
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 325,24,799,1145.5,1447
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 442,25,799,939.5,1130
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 319,14,805,903.5,1275
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 356,13,806,851.5,1275
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 321,9,820,914,977
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 438,40,820,1087,1724
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 348,12,824,999,1628
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 443,23,824,907,1212
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 352,19,826,1209,1327
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 439,16,830,1030.5,1628
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 256,26,836,1072,1612
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 255,12,852,1104,1583
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 250,14,855,1252,1703
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 444,57,857,946,1097
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 435,25,859,965,1718
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 224,34,863,1017.5,1719
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 248,22,871,1125,1810
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 432,42,880,1104,1609
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 253,13,883,1319.5,1605
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 330,12,894,997.5,1121
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 226,18,897,940,2297
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 254,34,897,1042,1573
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 437,32,903,1053.5,1738
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 322,6,904,937,1104
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 301,6,928,1169,1372
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 323,16,937,986,1443
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 317,16,957,1907,1947
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 320,10,958,1223.5,1450
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 333,16,958,1331.5,1701
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 341,4,958,1058,1158
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 222,26,959,1191,1933
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 331,11,959,1327.5,1933
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 155 - No Alcohol,11,969,1241,2160
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 316,18,987,1281.5,2279
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 220,22,995,1150,2297
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 154,11,999,1084,1628
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 115,15,1006,1612,1694
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 344,9,1020,1189,1196
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 101,20,1027,1600,2015
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 219,17,1028,1302,1612
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 121,21,1030,1115,1291
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 103,14,1031,1400,1574
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 244,10,1035,1267,1319
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 230,12,1038,1314,1533
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 302,24,1041,1341,2870
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 223,4,1062,1165.5,1269
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 251,6,1062,1188,1424
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 314,15,1065,1702.5,1983
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 150,23,1073,1270,1450
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 130,27,1076,1514.5,1758
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 104,24,1084,1531,2015
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 304,26,1090,1399,3861
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 312,7,1094,1182,1533
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 303,21,1097,1504,2336
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 218,4,1104,1146.5,1189
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 249,12,1104,1492,1638
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 252,11,1104,1235.5,1336
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 246,15,1104,1115,1290
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 124,14,1128,1327,1804
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 123,20,1136,1335,1733
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 125,9,1158,1552,1612
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 153,17,1181,1331,3582
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 225,8,1189,1275,1415
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 117,26,1196,1362,1902
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 231,10,1204,1451,1741
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 113,10,1207,1450,1543
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 122,18,1207,1412.5,4022
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 126,10,1209,1442.5,1995
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 146,19,1229,1458,2979
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 120,6,1240,1288,1336
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 128,20,1240,1344,2006
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 315,19,1244,1520,2057
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 108,35,1265,1871.5,3341
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 106,29,1274,1741,3285
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 114,16,1274,1442.5,1632
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 151,8,1274,1448,2920
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 119,17,1279,1401,2375
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 242,23,1283,1600,1894
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 152,16,1287,1494,2558
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 343,4,1305,1355.5,1406
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 112,25,1309,1567.5,2327
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 232,8,1330,1450,1810
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 149,6,1336,1712,2088
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 228,4,1336,1336,1336
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 105,24,1341,1692.5,2897
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 332,7,1347,1450,1612
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 148 - No Alcohol,8,1348,1459,2375
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Colonnade 221,18,1359,1452,1553
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 334,7,1362,1583,1588
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 243,18,1371,1612,2125
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 335,16,1378,1619,2818
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 342,10,1380,1694,2249
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 310,12,1382,1668,2015
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 336,14,1382,1735,2882
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 144,14,1385,1533,1881
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 307,3,1386,1579.5,1773
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 111,37,1395,1755,3379
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 305,8,1401,1661,2155
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 313,10,1411,1533.5,1902
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 204,24,1420,2015,2584
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 306,14,1427,1710.5,2490
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 110,26,1440,1893,4425
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 340,4,1450,1450,1450
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 107,21,1458,1813,2628
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 132,17,1462,2255,3205
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 309,14,1466,1587,1995
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 239,15,1479,2297,4986
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 142,20,1519,1915.5,3139
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 308,14,1531,1853,4021
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 234,10,1538,1970,2818
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 133,27,1543,1974,5629
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 339,24,1546,1712.5,2291
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 203,4,1554,1615.5,1677
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 212,14,1566,1933,3212
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 241,6,1572,1737,1933
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 216,4,1584,1584,1584
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 143,18,1605,2415,2570
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 235,8,1610,1736,2066
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Grandstand 338,13,1612,1985.5,2158
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 215,13,1614,2054.5,2899
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 141,12,1645,2132,3372
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 211,11,1686,2576,2874
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 131,12,1714,2153,2617
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 214,28,1728,1949,2809
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 206,11,1758,2257,3139
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 207,5,1800,2304.5,2809
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 311,8,1810,2269,2279
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 138,30,1843,2396,3302
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 140,17,1856,2536.5,3621
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 205,9,1883,2135.5,2576
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 136,20,2010,3076,6191
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 237,6,2012,2769,2809
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 202,2,2015,2015,2015
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 213,4,2015,2392,2769
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 240,4,2015,2054.5,2094
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 209,8,2081,2555,3206
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 210,10,2420,2528,2891
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Lower Level 134,8,2474,2674,2769
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Media Deck 233,2,2570,2570,2570
+2026-12-14T00:00:00Z,evman06xfxdz,Vivid Seats,Club Level 208,20,2737,3316,3861
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 110,288,219,271,1715
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 109,57,220,397,2069
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 103,83,238,313,2305
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 101,313,239,492.5,1715
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 102,200,243,530.5,2069
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 409,54,247,295.5,1007
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 108,155,248,752,2305
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 404,26,250,506,1182
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 405,94,253,336.5,3113
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 408,34,253,278,1182
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 310,32,256,353,1242
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 403,38,259,275,1007
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 302,28,272,1107,1396
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Floor - General Admission,182,273,320,1846
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 407,129,286,431.5,1295
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 104,151,292,766,2659
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 107,152,297,749,2659
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 105,61,303,519,2179
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 406,36,305,348,1211
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 106,82,307,821,1606
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 211,51,321,485,1479
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 201,61,327,607,1479
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 311,8,332,511,1015
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 210,152,335,468,1474
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 309,67,341,822.5,1558
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 202,169,343,573,1833
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 305,34,367,540,1717
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 307,59,367,714,1822
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 301,2,373,373,373
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 303,66,379,785.5,1479
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 304,50,379,528,825
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 308,39,395,641,1484
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 209,23,527,594.5,752
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 203,38,528,786.5,2260
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 306,36,532,579,2105
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 205,2,637,705,773
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 204,46,676,851.5,2696
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 208,45,677,1538,2418
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 207,3,707,1006.5,1306
+2026-12-14T00:00:00Z,ev06hsz05hh5,Vivid Seats,Section 206,6,766,1131.5,1560
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N26,39,235,310.5,395
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S44,131,240,298.5,744
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S4,66,241,295.5,398
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W6,69,243,265,339
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E42,75,251,266,333
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N19,12,253,289,351
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S3,53,263,314,438
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E40,276,264,350,389
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E38,28,270,293,383
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S51,56,270,310.5,322
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N22,56,271,322,476
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W15,118,271,396.5,522
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W16,115,271,361,498
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E33,223,272,391,625
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S45,42,273,315,1016
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N23,45,274,337.5,411
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S50,32,275,315.5,409
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E32,93,277,321,391
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N25,47,279,354,418
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N29,34,279,282,339
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E39,240,281,389.5,497
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N27,40,281,346.5,463
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E41,13,284,308,310
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W9,74,284,393,621
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S43,13,286,288.5,302
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W8,115,287,352,438
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E31,3,288,288,288
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N21,25,292,350,392
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S47,38,293,313.5,321
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S46,14,294,304,316
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N20,6,295,295,295
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S5,3,296,296,296
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W7,14,298,319,557
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E30,18,299,354,473
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S2,10,301,307,311
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section N28,14,302,322,342
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section S48,4,315,315,315
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W10,33,353,580,705
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W17,15,369,380.5,392
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W18,6,377,377,377
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E37,29,451,594,736
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W13,5,493,493,493
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E36,32,503,679,1411
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E35,26,550,712.5,1260
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W14,4,585,585,585
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W11,2,617,617,617
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section W12,2,744,744,744
+2026-12-14T00:00:00Z,evsbbsc9cwwg,Vivid Seats,Section E34,4,794,794,794
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Mezzanine Right,153,71,109.5,444
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Mezzanine Left,125,76,109,453
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Orchestra Left,40,84,114,592
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Orchestra Right,38,84,115,592
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Mezzanine Left Center,188,109,131,431
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Mezzanine Right Center,243,109,137,545
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Mezzanine Center,279,137,209,876
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Orchestra Left Center,378,137,207,665
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Orchestra Right Center,373,137,178,733
+2026-12-14T00:00:00Z,evjqdtd2qnx0,Vivid Seats,Orchestra Center,328,166,306,1502
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 104,30,37,51.5,136
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 204,36,39,47,99
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 211,37,39,45,95
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 313,2,40,40,40
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 103,55,43,117.5,263
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 212,71,43,123,338
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 312,6,43,43,43
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 111,16,45,52,62
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 202,48,45,80.5,168
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 203,33,45,79,173
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 216,25,45,129.5,645
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 224,23,45,59.5,717
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 201,42,50,87.5,587
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 213,79,50,123,236
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 226,25,50,73,622
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 125,37,53,103,255
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 217,40,55,104,717
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 118,75,56,98.5,232
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 122,51,56,108,288
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 124,12,56,166,267
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 215,80,56,133,633
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 123,54,61,84.5,355
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 112,29,62,153,277
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 119,70,66,98,445
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Suites,70,71,162,213
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 214,91,72,123,212
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 4,16,73,92,606
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 11,100,74,270.5,590
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 225,29,76,172,656
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 3,76,76,302,533
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 102,36,81,127,271
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 113,44,81,95,372
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 114,24,81,147,201
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 115,40,81,168,342
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 126,26,81,120,242
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 101,10,86,155,250
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 17,119,92,273,1340
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 24,122,100,273,1209
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 121,45,102,174,456
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 120,24,106,174,286
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 19,112,106,272.5,920
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 21,82,106,267,1209
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 22,96,106,272,396
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 20,87,109,273,1351
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 16,53,113,281.5,448
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 25,68,113,273,392
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 117,4,116,116,116
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 12,75,141,303,384
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Club 1,120,142,312.5,552
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Club 14,94,146,363.5,531
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 116,15,153,168,263
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Club 13,39,156,364,1209
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Club 2,80,163,331,674
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Cove 04,12,209,226.5,244
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Cove 11,8,217,220.5,224
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Cove 17,6,220,220,220
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Section 315,4,231,231,231
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor E,26,265,325,365
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Club 15,123,296,365,522
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Club 26,123,296,363.5,1081
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor G,9,298,349,365
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor A,39,320,684,1082
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor F,36,325,349,574
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor H,50,325,330.5,913
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor J,20,325,333,620
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor B,59,333,684,1082
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor D,12,333,466.5,837
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor M,27,333,783.5,1082
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor C,8,365,648,684
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor K,6,365,676,889
+2026-12-14T00:00:00Z,evtez6c8axjy,Vivid Seats,Floor L,4,647,718,789
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 414,30,397,508,596
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 415,46,405,516,804
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 419,27,407,507.5,591
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 418,29,419,508.5,856
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 420,9,420,514.5,587
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 226,97,426,574,1556
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 208,79,428,547,1026
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 413,17,429,499,562
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 417,37,430,459,746
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 214,12,432,526.5,853
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 416,20,432,516,580
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 222,80,435,635,925
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 227,56,442,550.5,1527
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 213,104,446,587.5,926
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 216,8,451,513.5,576
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 221,24,452,597,1046
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 314,9,454,507,638
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 212,81,456,629,2283
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 210,101,464,587,2149
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 211,117,469,626.5,3851
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 223,60,472,614,2333
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 312,8,475,504,548
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 315,4,475,692.5,910
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 220,13,484,502,1016
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 201,7,490,658,788
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 209,88,493,572,941
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,West Balcony 320,2,494,494,494
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,West Balcony 321,6,494,543.5,593
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 224,77,499,713.5,1536
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 217,13,501,520.5,662
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 215,8,503,531,540
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 310,7,508,555,877
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 225,72,510,630.5,1719
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 202,4,515,674.5,834
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 219,11,530,564,749
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,West Balcony 322,7,538,538,538
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 206,2,551,551,551
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 327,6,572,631,690
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 311,7,590,639,688
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 313,4,605,605,605
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 111,40,607,936,3443
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 207,10,614,634,936
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 112,39,620,801,1367
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 101,20,634,809,1157
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 218,4,651,651,651
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 103,25,665,852,1196
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 120,69,681,1019,1898
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 102,46,688,1260.5,2311
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 328,3,707,707,707
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 110,79,732,1158.5,1827
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Chase Bridge 326,3,746,746,746
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 114,65,780,1114,2002
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 113,32,827,923.5,1040
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 104,65,853,1134,1756
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 2,44,911,1575,5098
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 223LWC,4,936,936,936
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 8,35,951,1388,3423
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 109,52,959,1432,3779
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 115,72,980,1555,7793
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 1,21,996,1886.5,5023
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 3,26,998,2532,6034
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 7,23,998,1927,4199
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 119,49,1106,1375.5,2606
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 106,36,1127,2004,3081
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 105,47,1188,1845,3609
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 118,55,1211,2221,5997
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 9,17,1254,2019,5290
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 108,52,1339,2040,3974
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Madison Club 66,2,1343,1343,1343
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Madison Club 65,2,1465,1465,1465
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 116,33,1468,2307,3582
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 117,21,1618,2928,3312
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Section 107,48,1867,2978,4854
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 11,8,5402,8015.5,10911
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 12,8,5505,8090,8504
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 4,10,5961,7934,10389
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 6,10,6674,8128,12445
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 5,4,6724,7609,8494
+2026-12-14T00:00:00Z,evz1vvx2cd1q,Vivid Seats,Floor 10,8,6845,8833.5,10822
+2026-12-14T00:00:00Z,ev0sm812tgax,Vivid Seats,Grand Tier Center,185,93,131,522
+2026-12-14T00:00:00Z,ev0sm812tgax,Vivid Seats,Grand Tier Left,306,93,134,574
+2026-12-14T00:00:00Z,ev0sm812tgax,Vivid Seats,Grand Tier Right,270,95,131,477
+2026-12-14T00:00:00Z,ev0sm812tgax,Vivid Seats,Orchestra,199,192,594,982
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 310,27,108,122,286
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 307,41,109,124,197
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 311,36,109,121,179
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 308,30,110,149.5,689
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 334,131,111,155.5,269
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 305,58,113,140,191
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 306,25,113,146,428
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 312,24,113,127,221
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 313,69,113,145,351
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 304,59,119,133,155
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 314,86,120,134,173
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 315,40,121,129,179
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 303,66,122,132.5,184
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 309,11,124,158,410
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 318,101,124,167,269
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 302,140,125,155,211
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 317,77,131,162,188
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 333,181,134,156.5,269
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 301,55,136,156,460
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 319,124,138,154.5,269
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 203,18,141,170,569
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Upper Level 316,125,142,159.5,269
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 201,13,156,233,302
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 206,27,156,170,220
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 210,22,156,184.5,201
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 211,35,157,172,231
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 202,30,158,219,627
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 207,28,158,162.5,184
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 205,26,159,189,229
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 212,24,159,172,237
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 213,21,159,187,257
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 204,25,162,180,213
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 217,12,162,233.5,272
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 219,41,163,256,599
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 208,13,173,182.5,208
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 209,37,177,203,627
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 214,29,177,207,310
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 215,14,177,181.5,227
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 234,15,183,224,285
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 105,73,183,279,769
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 233,45,188,197,291
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 103,67,188,246,339
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 110,94,188,246,687
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 102,66,189,246,687
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 108,23,189,246,339
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 218,34,192,247,314
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 104,21,192,235.5,339
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 107,57,194,236,769
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 109,85,194,246,429
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Club Level 216,24,197,217,261
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 106,14,202,221,292
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 101,109,218,293.5,829
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 111,149,222,283,746
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 121,84,238,494,1251
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Floor 1,150,267,422,1457
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Floor 2,113,276,546,1146
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Floor 3,149,276,825.5,1443
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Floor 4,122,276,282.5,784
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Floor 6,102,276,287,784
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 122,97,277,452,640
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Floor 5,26,327,351,434
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 112,89,337,464,806
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,General Admission Pit,25,341,353,650
+2026-12-14T00:00:00Z,ev42f350z7fe,Vivid Seats,Lower Level 113,75,425,516.5,650
