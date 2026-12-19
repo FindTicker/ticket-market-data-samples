@@ -1,11 +1,11 @@
 {
   "name": "ticket-market-data-samples",
   "title": "Ticket Market Data Samples: primary vs resale prices, listings and completed sales",
-  "description": "Real snapshots of the live event ticket market from Ticker (findticker.com): all-in floor and median prices across Vivid Seats, StubHub, SeatGeek, Gametime, Ticketmaster Resale and Ticketmaster primary, listing depth, featured section-level prices, and completed resale sales velocity for upcoming US concerts, NFL, NBA, NHL and college games, residencies and theater.",
-  "version": "2026.12.17",
+  "description": "Real snapshots of the live event ticket market from Ticker (findticker.com): all-in floor and median prices across Vivid Seats, StubHub, SeatGeek, Gametime, Ticketmaster Resale and Ticketmaster primary, listing depth, featured section-level prices, and completed resale sales velocity for upcoming US concerts, NFL, NBA, NHL and college games, residencies and theater, and one week of section-level asking prices and completed sales before six past events.",
+  "version": "2026.12.18",
   "created": "2026-12-17",
   "homepage": "https://findticker.com/",
-  "keywords": ["ticket market data", "secondary ticket market", "ticket prices", "primary vs resale", "ticket sales data", "StubHub", "Vivid Seats", "SeatGeek", "Ticketmaster", "Gametime", "concerts", "NFL", "NBA", "NHL", "theater"],
+  "keywords": ["ticket market data", "secondary ticket market", "ticket prices", "primary vs resale", "ticket sales data", "StubHub", "Vivid Seats", "SeatGeek", "Ticketmaster", "Gametime", "concerts", "NFL", "NBA", "NHL", "theater", "completed sales by section"],
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -132,6 +132,76 @@
           {"name": "ticketmaster_primary_seats_taken_24h", "type": "integer", "constraints": {"minimum": 0}, "description": "Ticketmaster primary seats removed from open primary inventory over 24 hours."},
           {"name": "ticketmaster_sections_with_seats_taken_24h", "type": "integer", "constraints": {"minimum": 0}},
           {"name": "ticker_url", "type": "string", "constraints": {"required": true}}
+        ]
+      }
+    },
+    {
+      "name": "past_events",
+      "path": "data/past_events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Six US events that took place from 2026-12-12 to 2026-12-15: three concerts and an NFL, NBA and NHL game.",
+      "schema": {
+        "primaryKey": ["event_id"],
+        "fields": [
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}, "description": "Ticker event id. Open it at https://findticker.com/events/{event_id}."},
+          {"name": "event_name", "type": "string", "constraints": {"required": true}},
+          {"name": "performer", "type": "string", "description": "Headliner or home team."},
+          {"name": "category", "type": "string", "constraints": {"required": true, "enum": ["concerts", "sports", "theater"]}},
+          {"name": "genre_or_league", "type": "string", "description": "League or genre, blank when none applies."},
+          {"name": "local_date", "type": "date", "constraints": {"required": true}, "description": "Event date at the venue."},
+          {"name": "local_time", "type": "string", "description": "Start time at the venue, 24 hour clock."},
+          {"name": "starts_at_utc", "type": "datetime", "constraints": {"required": true}},
+          {"name": "venue_name", "type": "string", "constraints": {"required": true}},
+          {"name": "venue_city", "type": "string", "constraints": {"required": true}},
+          {"name": "venue_state", "type": "string"},
+          {"name": "venue_capacity", "type": "integer"},
+          {"name": "ticker_url", "type": "string", "constraints": {"required": true}}
+        ]
+      }
+    },
+    {
+      "name": "past_event_section_prices_daily",
+      "path": "data/past_event_section_prices_daily.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Resale asking prices and tickets on sale by section on Vivid Seats and StubHub, one reading a day over the 7 days before each past event.",
+      "schema": {
+        "primaryKey": ["event_id", "marketplace", "section", "day_before_start"],
+        "foreignKeys": [{"fields": "event_id", "reference": {"resource": "past_events", "fields": "event_id"}}],
+        "fields": [
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}},
+          {"name": "marketplace", "type": "string", "constraints": {"required": true, "enum": ["Vivid Seats", "StubHub"]}},
+          {"name": "section", "type": "string", "constraints": {"required": true}, "description": "Section as the marketplace labels it."},
+          {"name": "day_before_start", "type": "integer", "constraints": {"required": true, "minimum": 1, "maximum": 7}, "description": "Which 24 hours before the start time: 1 is the 24 hours that end at the start, 7 is the 24 hours that begin 7 days before it."},
+          {"name": "read_at", "type": "datetime", "constraints": {"required": true}, "description": "The marketplace reading used, UTC: the last one at least 2 hours before that 24 hours ends."},
+          {"name": "tickets", "type": "integer", "constraints": {"minimum": 0}, "description": "Tickets on sale in the section."},
+          {"name": "listings", "type": "integer", "constraints": {"minimum": 0}, "description": "Listings on sale in the section."},
+          {"name": "lowest_all_in_usd", "type": "number", "constraints": {"minimum": 0}, "description": "Lowest all-in asking price per ticket in the section."},
+          {"name": "median_all_in_usd", "type": "number", "constraints": {"minimum": 0}, "description": "Median all-in asking price per ticket in the section."},
+          {"name": "highest_all_in_usd", "type": "number", "constraints": {"minimum": 0}, "description": "Highest all-in asking price per ticket in the section."}
+        ]
+      }
+    },
+    {
+      "name": "past_event_section_sales_daily",
+      "path": "data/past_event_section_sales_daily.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Completed resale sales by section on Vivid Seats and StubHub, per 24 hours, over the 7 days before each past event.",
+      "schema": {
+        "primaryKey": ["event_id", "marketplace", "section", "day_before_start"],
+        "foreignKeys": [{"fields": "event_id", "reference": {"resource": "past_events", "fields": "event_id"}}],
+        "fields": [
+          {"name": "event_id", "type": "string", "constraints": {"required": true, "pattern": "^ev[a-z0-9]{10}$"}},
+          {"name": "marketplace", "type": "string", "constraints": {"required": true, "enum": ["Vivid Seats", "StubHub"]}},
+          {"name": "section", "type": "string", "constraints": {"required": true}, "description": "Section as the marketplace labels it."},
+          {"name": "day_before_start", "type": "integer", "constraints": {"required": true, "minimum": 1, "maximum": 7}, "description": "Which 24 hours before the start time: 1 is the 24 hours that end at the start, 7 is the 24 hours that begin 7 days before it."},
+          {"name": "completed_sales", "type": "integer", "constraints": {"required": true, "minimum": 1}, "description": "Completed resale purchases in the section in that 24 hours. One purchase can cover several tickets."},
+          {"name": "tickets", "type": "integer", "constraints": {"minimum": 0}, "description": "Tickets in those purchases, counted where the purchase's ticket count is recorded."}
         ]
       }
     }

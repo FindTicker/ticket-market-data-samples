@@ -27,6 +27,12 @@ configs:
     data_files: data/section_prices.csv
   - config_name: featured_event_sales_velocity
     data_files: data/featured_event_sales_velocity.csv
+  - config_name: past_events
+    data_files: data/past_events.csv
+  - config_name: past_event_section_prices_daily
+    data_files: data/past_event_section_prices_daily.csv
+  - config_name: past_event_section_sales_daily
+    data_files: data/past_event_section_sales_daily.csv
 ---
 
 # Ticket Market Data Samples: Primary vs Resale Prices, Listings and Completed Sales
@@ -45,6 +51,9 @@ Every number came from a real market reading. Nothing is modeled, smoothed or in
 | `data/marketplace_prices.csv` | 480 | an event on one marketplace: all-in floor, all-in median, before-fee prices, listings, tickets | as of Dec 14, 2026 |
 | `data/section_prices.csv` | 477 | a priced Vivid Seats section across the eight featured events | as of Dec 14, 2026 |
 | `data/featured_event_sales_velocity.csv` | 8 | a featured event's completed resale purchases and primary seats taken, split by marketplace | read Dec 16, 2026 |
+| `data/past_events.csv` | 6 | a past US event: date, start time, venue and capacity | held Dec 12 to Dec 15, 2026 |
+| `data/past_event_section_prices_daily.csv` | 5,892 | a Vivid Seats or StubHub section on one of the 7 days before a past event: tickets, listings, lowest, median and highest all-in asking price | daily, 7 days before each start |
+| `data/past_event_section_sales_daily.csv` | 1,667 | a Vivid Seats or StubHub section with at least one completed sale on one of the 7 days before a past event: completed sales and the tickets in them | daily, 7 days before each start |
 
 Coverage: 35 sports events (NFL, NBA, NHL, college football and basketball, UFC, WWE), 27 concerts and Las Vegas residencies, and 18 theater dates, scheduled from Dec 14, 2026 to Apr 4, 2027 at US venues.
 
@@ -103,6 +112,21 @@ Per event, split by marketplace, read live on Dec 16, 2026:
 
 The Winter Classic had 435 Ticketmaster primary seats leave open primary inventory in one day, more than the 111 tickets StubHub reported selling for it all week. The Packers and Bears game had 4 primary seats left and none taken that day, while StubHub reported 495 tickets sold in the week.
 
+## Sample: the last week before six past events
+
+`data/past_events.csv` lists six US events held Dec 12 to Dec 15, 2026, and two daily files hold their section prices and completed sales on Vivid Seats and StubHub for the 7 days before each start. Across the six events, the two marketplaces had 2,625 completed resale sales in that week, and 949 of them (36%) came in the last 24 hours (`data/past_event_section_sales_daily.csv`).
+
+| Event | Date | Vivid Seats completed sales, 7d | StubHub completed sales, 7d | Share of sales in last 24h | Vivid Seats lowest all-in, day 7 to day 1 |
+|---|---|---:|---:|---:|---:|
+| The Eagles in Las Vegas | 2026-12-12 | 199 | 320 | 38% | $233 to $212 |
+| Los Angeles Rams at San Francisco 49ers | 2026-12-13 | 214 | 713 | 28% | $197 to $209 |
+| New York Knicks at Houston Rockets | 2026-12-14 | 173 | 277 | 40% | $33 to $36 |
+| Gracie Abrams in Inglewood | 2026-12-14 | 61 | 229 | 46% | $31 to $15 |
+| New York Rangers at New Jersey Devils | 2026-12-15 | 119 | 229 | 37% | $90 to $50 |
+| Pentatonix in Austin | 2026-12-15 | 34 | 57 | 51% | $74 to $36 |
+
+Over the week, the lowest all-in asking price fell by about half for Gracie Abrams, Pentatonix and Rangers at Devils, and rose for the NFL and NBA games (`data/past_event_section_prices_daily.csv`). StubHub section 121 at the Rams and 49ers game had the most completed sales of any section, 28 in the week (`data/past_event_section_sales_daily.csv`). `data/events.csv` lists Gracie Abrams and Pentatonix as upcoming events read Dec 14, 2026, so you can set that snapshot beside their daily section rows.
+
 ## Load it
 
 ```python
@@ -126,6 +150,15 @@ print(under[["event_name", "local_date", "primary_lowest_all_in_usd",
 # cheapest sections inside one venue
 seats = sections[sections.event_id == "evz1vvx2cd1q"]
 print(seats.nsmallest(5, "lowest_all_in_usd")[["section", "tickets", "lowest_all_in_usd", "median_all_in_usd"]])
+
+# the last week before a past event: completed sales and the lowest asking price, day by day
+past_sales = pd.read_csv(base + "past_event_section_sales_daily.csv")
+past_prices = pd.read_csv(base + "past_event_section_prices_daily.csv")
+game = "ev20qddxg80s"  # Los Angeles Rams at San Francisco 49ers
+print(past_sales[past_sales.event_id == game]
+      .groupby(["day_before_start", "marketplace"]).completed_sales.sum().unstack())
+print(past_prices[past_prices.event_id == game]
+      .groupby(["day_before_start", "marketplace"]).lowest_all_in_usd.min().unstack())
 ```
 
 Check the files against `datapackage.json`:
@@ -195,6 +228,43 @@ python scripts/validate_csvs.py
 | `ticketmaster_sections_with_seats_taken_24h` | integer | Sections those seats came from |
 | `ticker_url` | string | Event page on Ticker |
 
+`data/past_events.csv`
+
+| Column | Type | Meaning |
+|---|---|---|
+| `event_id` | string | Ticker event id. Open it at `https://findticker.com/events/{event_id}` |
+| `event_name` | string | Event title |
+| `performer` | string | Headliner or home team |
+| `category` | string | `concerts` or `sports` |
+| `genre_or_league` | string | League or genre, blank when none applies |
+| `local_date`, `local_time` | date, string | Date and start time at the venue |
+| `starts_at_utc` | datetime | Start time in UTC |
+| `venue_name`, `venue_city`, `venue_state`, `venue_capacity` | string, integer | Venue |
+| `ticker_url` | string | Event page on Ticker |
+
+`data/past_event_section_prices_daily.csv`
+
+| Column | Type | Meaning |
+|---|---|---|
+| `event_id` | string | Ticker event id, as in `data/past_events.csv` |
+| `marketplace` | string | `Vivid Seats` or `StubHub` |
+| `section` | string | Section name as the marketplace labels it |
+| `day_before_start` | integer | 1 to 7. Day 1 is the 24 hours that end at the start time; day 7 is the 24 hours that begin 7 days before it |
+| `read_at` | datetime | UTC time of the reading used: the last one at least 2 hours before that day ends |
+| `tickets`, `listings` | integer | Tickets and listings on sale in the section |
+| `lowest_all_in_usd`, `median_all_in_usd`, `highest_all_in_usd` | number | All-in asking prices per ticket in the section, after marketplace fees |
+
+`data/past_event_section_sales_daily.csv`
+
+| Column | Type | Meaning |
+|---|---|---|
+| `event_id` | string | Ticker event id, as in `data/past_events.csv` |
+| `marketplace` | string | `Vivid Seats` or `StubHub` |
+| `section` | string | Section name as the marketplace labels it |
+| `day_before_start` | integer | 1 to 7, as in `data/past_event_section_prices_daily.csv` |
+| `completed_sales` | integer | Completed resale purchases in the section that day. One purchase can cover several tickets |
+| `tickets` | integer | Tickets in those purchases, counted where the purchase records its ticket count |
+
 Blank means the marketplace had no reading for that field. It never means zero.
 
 The full machine readable schema is in [`datapackage.json`](datapackage.json) (Frictionless Data Package).
@@ -204,9 +274,10 @@ The full machine readable schema is in [`datapackage.json`](datapackage.json) (F
 - **All-in price** is the listed asking price per ticket after the marketplace's fees, as the marketplace shows it. Ticketmaster and Ticketmaster Resale all-in prices include the taxes Ticketmaster charges. Vivid Seats all-in prices are before taxes. For StubHub, SeatGeek and Gametime, tax treatment is not confirmed.
 - **Snapshot files** use each marketplace's latest reading at or before `as_of`.
 - **Event selection:** 80 upcoming headline US events across sports, concerts and theater with active primary and secondary listings. This is a sample, not the full market.
-- **Completed sales** are real completed resale purchases on Vivid Seats and StubHub, recorded separately from unsold listings and delistings. One completed purchase can cover multiple tickets; Vivid Seats and StubHub order counts stay in separate columns and are never summed across marketplaces. StubHub's own reported ticket count is also kept separate because it counts tickets rather than orders.
+- **Completed sales** are real completed resale purchases on Vivid Seats and StubHub, recorded separately from unsold listings and delistings. One completed purchase can cover multiple tickets; in `data/featured_event_sales_velocity.csv`, Vivid Seats and StubHub order counts stay in separate columns and are never summed across marketplaces. StubHub's own reported ticket count is also kept separate because it counts tickets rather than orders.
 - **Primary seats taken** is a primary-market inventory measure, distinct from resale completed sales: it counts Ticketmaster primary seats removed from open primary inventory between seat-map readings.
 - **Section prices** cover Vivid Seats sections for the eight featured events.
+- **Past-event daily files** use 24-hour days counted back from each start time: day 1 ends at the start, and day 7 begins 7 days before it. Prices use the last reading at least 2 hours before each day ends (`read_at`, UTC). A Vivid Seats completed sale counts in the day it happened; a StubHub completed sale counts in the day that holds the end of the window in which Ticker recorded it. The files keep Vivid Seats and StubHub on separate rows; the 2,625 total in the sample above adds the two.
 - **IDs** are Ticker public ids. Each one opens the live event page at `https://findticker.com/events/{event_id}`.
 
 ## Live data
@@ -220,7 +291,7 @@ These files are fixed samples. Full historical price series, percentile distribu
 
 ```
 Ticker (2026). Ticket Market Data Samples: Primary vs Resale Prices, Listings and Completed Sales
-(Version 2026.12.17) [Data set]. CC BY 4.0. https://github.com/FindTicker/ticket-market-data-samples
+(Version 2026.12.18) [Data set]. CC BY 4.0. https://github.com/FindTicker/ticket-market-data-samples
 ```
 
 ```bibtex
@@ -228,7 +299,7 @@ Ticker (2026). Ticket Market Data Samples: Primary vs Resale Prices, Listings an
   author       = {{Ticker}},
   title        = {Ticket Market Data Samples: Primary vs Resale Prices, Listings and Completed Sales},
   year         = {2026},
-  version      = {2026.12.17},
+  version      = {2026.12.18},
   howpublished = {\url{https://github.com/FindTicker/ticket-market-data-samples}},
   note         = {CC BY 4.0. Live data: \url{https://findticker.com/docs/mcp}}
 }
