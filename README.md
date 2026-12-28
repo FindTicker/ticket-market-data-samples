@@ -114,18 +114,18 @@ The Winter Classic had 435 Ticketmaster primary seats leave open primary invento
 
 ## Sample: the last week before six past events
 
-`data/past_events.csv` lists six US events held Dec 12 to Dec 15, 2026, and two daily files hold their section prices and completed sales on Vivid Seats and StubHub for the 7 days before each start. Across the six events, the two marketplaces had 2,625 completed resale sales in that week, and 949 of them (36%) came in the last 24 hours (`data/past_event_section_sales_daily.csv`).
+`data/past_events.csv` lists six US events held Dec 12 to Dec 15, 2026, and two daily files hold their section prices and completed sales on Vivid Seats and StubHub for the 7 days before each start. On Vivid Seats, 336 of the week's 800 recorded sales (42%) came in the last 24 hours (`data/past_event_section_sales_daily.csv`).
 
-| Event | Date | Vivid Seats completed sales, 7d | StubHub completed sales, 7d | Share of sales in last 24h | Vivid Seats lowest all-in, day 7 to day 1 |
+| Event | Date | Vivid Seats recorded sales, 7d | StubHub recorded sales, 7d | Share of Vivid Seats sales in last 24h | Vivid Seats lowest all-in, day 7 to day 1 |
 |---|---|---:|---:|---:|---:|
-| The Eagles in Las Vegas | 2026-12-12 | 199 | 320 | 38% | $233 to $212 |
-| Los Angeles Rams at San Francisco 49ers | 2026-12-13 | 214 | 713 | 28% | $197 to $209 |
-| New York Knicks at Houston Rockets | 2026-12-14 | 173 | 277 | 40% | $33 to $36 |
-| Gracie Abrams in Inglewood | 2026-12-14 | 61 | 229 | 46% | $31 to $15 |
-| New York Rangers at New Jersey Devils | 2026-12-15 | 119 | 229 | 37% | $90 to $50 |
-| Pentatonix in Austin | 2026-12-15 | 34 | 57 | 51% | $74 to $36 |
+| The Eagles in Las Vegas | 2026-12-12 | 199 | 320 | 40% | $233 to $212 |
+| Los Angeles Rams at San Francisco 49ers | 2026-12-13 | 214 | 713 | 36% | $197 to $209 |
+| New York Knicks at Houston Rockets | 2026-12-14 | 173 | 277 | 48% | $33 to $36 |
+| Gracie Abrams in Inglewood | 2026-12-14 | 61 | 229 | 52% | $31 to $15 |
+| New York Rangers at New Jersey Devils | 2026-12-15 | 119 | 229 | 44% | $90 to $50 |
+| Pentatonix in Austin | 2026-12-15 | 34 | 57 | 35% | $74 to $36 |
 
-Over the week, the lowest all-in asking price fell by about half for Gracie Abrams, Pentatonix and Rangers at Devils, and rose for the NFL and NBA games (`data/past_event_section_prices_daily.csv`). StubHub section 121 at the Rams and 49ers game had the most completed sales of any section, 28 in the week (`data/past_event_section_sales_daily.csv`). `data/events.csv` lists Gracie Abrams and Pentatonix as upcoming events read Dec 14, 2026, so you can set that snapshot beside their daily section rows.
+Over the week, the lowest all-in asking price fell by about half for Gracie Abrams, Pentatonix and Rangers at Devils, and rose for the NFL and NBA games (`data/past_event_section_prices_daily.csv`). StubHub section 121 at the Rams and 49ers game had the most recorded sales of any section, 28 in the week (`data/past_event_section_sales_daily.csv`). `data/events.csv` lists Gracie Abrams and Pentatonix as upcoming events read Dec 14, 2026, so you can set that snapshot beside their daily section rows.
 
 ## Load it
 
@@ -277,7 +277,7 @@ The full machine readable schema is in [`datapackage.json`](datapackage.json) (F
 - **Completed sales** are real completed resale purchases on Vivid Seats and StubHub, recorded separately from unsold listings and delistings. One completed purchase can cover multiple tickets; in `data/featured_event_sales_velocity.csv`, Vivid Seats and StubHub order counts stay in separate columns and are never summed across marketplaces. StubHub's own reported ticket count is also kept separate because it counts tickets rather than orders.
 - **Primary seats taken** is a primary-market inventory measure, distinct from resale completed sales: it counts Ticketmaster primary seats removed from open primary inventory between seat-map readings.
 - **Section prices** cover Vivid Seats sections for the eight featured events.
-- **Past-event daily files** use 24-hour days counted back from each start time: day 1 ends at the start, and day 7 begins 7 days before it. Prices use the last reading at least 2 hours before each day ends (`read_at`, UTC). A Vivid Seats completed sale counts in the day it happened; a StubHub completed sale counts in the day that holds the end of the window in which Ticker recorded it. The files keep Vivid Seats and StubHub on separate rows; the 2,625 total in the sample above adds the two.
+- **Past-event daily files** use 24-hour days counted back from each start time: day 1 ends at the start, and day 7 begins 7 days before it. Prices use the last reading at least 2 hours before each day ends (`read_at`, UTC). A Vivid Seats completed sale counts in the day it happened; a StubHub completed sale counts in the day that holds the end of the window in which Ticker recorded it. The files keep Vivid Seats and StubHub on separate rows.
 - **IDs** are Ticker public ids. Each one opens the live event page at `https://findticker.com/events/{event_id}`.
 
 ## Live data
